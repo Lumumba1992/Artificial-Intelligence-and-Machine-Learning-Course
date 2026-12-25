@@ -1,0 +1,31 @@
+---
+title: "Palmer Penguines Dataset"
+author: "Lumumba W. Victor"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, comment = NA, message = FALSE, warning = FALSE,
+                      fig.height = 5, fig.width = 8)
+```
+
+```{r}
+library(palmerpenguins)
+data("penguins")
+head(penguins, 10)
+```
+
+```{r}
+write.csv(penguins, "penguins_data.csv", row.names = FALSE)
+```
+
+
+
+
+
+
+
+
+
+
